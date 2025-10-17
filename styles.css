@@ -1,0 +1,50 @@
+body {
+    background-color: azure;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    text-align: center;
+    color: darkblue;
+}
+
+.img-principal {
+    width: 100%;
+    height: auto;
+}
+
+p {
+    text-align: justify;
+    font-size: 13pt;
+}
+
+.img-secundaria {
+    width: 20%;
+    display: block;
+    margin: auto;
+}
+
+.galeria {
+    text-align: center;
+}
+
+.galeria img {
+    width: 20%;
+    margin: 5px;
+}
+
+.enlaces {
+    font-size: 20pt;
+    color: red;
+    text-align: center;
+}
+
+.enlaces a {
+    color: red;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.enlaces a:hover {
+    text-decoration: underline;
+}
